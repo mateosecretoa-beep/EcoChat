@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d18">
+  <meta name="description" content="EcoChat: conecta y conversa.">
+  <title>EcoChat</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="EcoChat inicio">
+        <span class="brand-mark">E</span><span>EcoChat</span>
+      </a>
+
+      <div class="profile-card">
+        <div class="avatar avatar-self">M</div>
+        <div class="profile-copy"><strong>Mi perfil</strong><small>En este dispositivo</small></div>
+        <button class="icon-button" id="profileButton" aria-label="Información del perfil">⋯</button>
+      </div>
+
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Buscar conversaciones" aria-label="Buscar conversaciones">
+      </label>
+
+      <div class="section-heading"><span>MENSAJES</span><button id="newChatButton" class="text-button">＋ Nuevo</button></div>
+      <div id="conversationList" class="conversation-list">
+        <div class="empty-list"><span class="empty-symbol">✉</span><strong>Tu bandeja está vacía</strong><p>Inicia una conversación de demostración.</p></div>
+      </div>
+      <div class="sidebar-footer"><span class="online-dot"></span> EcoChat · versión de demostración</div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <span class="mobile-brand"><span class="brand-mark">E</span> EcoChat</span>
+        <span class="privacy-pill">◆ Privacidad como prioridad</span>
+      </header>
+
+      <section id="welcomeView" class="welcome-view">
+        <div class="hero-mark">E</div>
+        <p class="eyebrow">CONECTA A TU MANERA</p>
+        <h1>Bienvenido a <span>EcoChat</span></h1>
+        <p class="hero-description">Un espacio sencillo para conversar y compartir.</p>
+        <div class="feature-grid">
+          <article class="feature-card"><span>◈</span><strong>Privacidad</strong><p>Diseñado con la seguridad como prioridad.</p></article>
+          <article class="feature-card"><span>⚡</span><strong>Sencillez</strong><p>Una experiencia clara y fácil de usar.</p></article>
+          <article class="feature-card"><span>🌱</span><strong>Modo Eco</strong><p>Una base para optimizar recursos.</p></article>
+        </div>
+        <button class="primary-button" id="welcomeNewChat">＋ Crear chat de prueba</button>
+        <p class="demo-note">Demostración local: todavía no envía mensajes a otras personas.</p>
+      </section>
+
+      <section id="chatView" class="chat-view hidden" aria-label="Conversación de demostración">
+        <header class="chat-header">
+          <div class="avatar">E</div>
+          <div><strong id="chatTitle">Chat de prueba</strong><small>Conversación local</small></div>
+          <button class="icon-button" id="closeChatButton" aria-label="Cerrar conversación">×</button>
+        </header>
+        <div id="messages" class="messages" aria-live="polite">
+          <div class="system-message">Esta conversación es una demostración guardada solo en esta página.</div>
+        </div>
+        <form id="messageForm" class="message-form">
+          <input id="messageInput" maxlength="1000" autocomplete="off" placeholder="Escribe un mensaje de prueba..." aria-label="Escribe un mensaje">
+          <button class="send-button" type="submit">Enviar</button>
+        </form>
+      </section>
+      <footer class="page-footer">EcoChat · Conecta con tranquilidad.</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
